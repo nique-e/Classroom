@@ -1,0 +1,206 @@
+*{
+    padding: 0;
+    margin: 0;
+}
+
+.main{
+    background-image:url("https://assets.nflxext.com/ffe/siteui/vlv3/4ffe3d37-1fc1-4d93-b61a-1fa58c11ccff/web/IN-en-20251124-TRIFECTA-perspective_9f00d07d-f08e-494f-8907-92371138c534_large.jpg") ;
+    background-position: center center;
+    background-size:max(1200px,100vw) ;
+    background-repeat: no-repeat;
+    height: 110vh;
+    position: relative;
+}
+body{
+    background-color: black;
+}
+
+.main .box{
+    height: 110vh;
+    width: 100%;
+    opacity: 0.74;
+    position: absolute;
+    top: 0;
+    background-color: black;
+}
+
+nav {
+    max-width: 60vw;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 62px;
+}
+nav img{
+    color: red;
+    width: 114px;
+    position: relative;
+    z-index: 10;
+}
+
+nav button{
+     position: relative;
+    z-index: 10;
+
+}
+
+.hero {
+    height: calc(100% - 62px); 
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    color: white;
+    position: relative;
+    gap: 10px;
+    padding: 0 20px;
+
+}
+
+.hero> :first-child{
+    font-weight: 800;
+    font-size: 64px;
+    text-align: center; 
+
+}
+
+.hero> :nth-child(2){
+    font-weight: 700;
+    font-size: 50px;
+    text-align: center;
+}
+
+.hero> :nth-child(3){
+    font-weight: 600;
+    font-size: 48px;
+    text-align: center;
+}
+.hero> :nth-child(4){
+    font-weight: 400;
+    font-size: 24px;
+    text-align: center;
+}
+
+.separation{
+    height: 0.25rem;
+    background-color: gray;
+}
+
+.btn{
+    padding: 3px 8px;
+    font-weight: 400;
+    border-radius: 3px;
+    border: 1px solid white;
+    color: white;
+    cursor: pointer;
+    background-color: rgba(248,243,243,0.342);
+}
+
+.btn-red{
+ background-color: red;
+ padding: 3px 24px;
+ font-size: 20px;
+ font-weight: 350;
+ border-radius: 3px;
+ color: white;
+}
+
+.btn-red-sm {
+    background-color: red;
+    border-radius: 3px;
+   color: white;
+   border: none;
+}
+.hero-buttons {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 16px;
+
+}
+
+.main input {
+ color: white;
+ padding: 10px 101px 18px 34px;
+ font-size: 12px;
+ font-weight: 600;
+ border-radius: 3px;
+background-color: rgba(23, 23, 23, 0.7);
+border: 1px solid rgba(23, 23, 23, 0.5);
+}
+
+.first {
+    display: flex;
+    justify-content: center;
+    max-width: 70rem;
+    margin: auto;
+    color: white;
+    height: 25rem;
+    top: 40px;
+
+}
+
+.secImg {
+    width: 50vw;
+    position: relative;
+
+}
+.secImg img{
+    width: 21vw;
+    position: relative;
+    border-radius: 10px;
+    box-shadow: 3px 4px 12px  white;
+    right: 0;
+    z-index: 10;
+ 
+}
+
+.first > div :first-child{
+    font-size: 22px;
+    text-align: center;
+    top: 40px;
+    text-align: center;
+    font-weight: bolder;
+    align-items: center;
+}
+
+.secImg video {
+    position: absolute;
+    top: 51px;
+    right: 0;
+}
+.text span{
+    text-align: center;
+    display: flex;
+    justify-content: center;
+    top: 40px;
+    position: relative;
+}
+
+.faqbox span {
+    text-align: center;
+    font-size: 28px;
+    color: white;
+}
+
+.faqbox:hover {
+    background-color: gray;
+}
+
+.faqbox  {
+    font-size: 24px;
+    transition: all 5s ease-out;
+    display: flex;
+    justify-content: space-evenly;
+    background-color: #414141;
+    padding: 20px;
+    margin: 14px auto;
+    max-width: 60vw;
+    cursor: pointer;
+}
+
+footer {
+    display: grid
+    grid-template-columns:1fr 1fr 1fr 1fr;
+}
